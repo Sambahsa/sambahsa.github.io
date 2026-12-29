@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Sambahsa?</title>
+<link rel="icon" type="image/png" href="sambahsa-logo.png">
+<link rel="stylesheet" href="site.css">
+<style>
+  .bilingual { position: relative; }
+  .bilingual input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+  .bilingual label {
+    display: inline-block;
+    padding: .4em 1em;
+    border: 1px solid var(--link);
+    color: var(--link);
+    cursor: pointer;
+  }
+  label[for="english"] { border-radius: 2em 0 0 2em; }
+  label[for="french"] { border-radius: 0 2em 2em 0; }
+  input:checked + label { background: var(--link); color: var(--paper); }
+  input:focus-visible + label { outline: 2px solid var(--link); outline-offset: 3px; }
+  #english:checked ~ article[lang="fr"],
+  #french:checked ~ article[lang="en"] { display: none; }
+  article { overflow-wrap: anywhere; }
+  article h2:first-child { margin-top: .85em; }
+  article h3 { font-size: 1.1em; line-height: 1.35; }
+  article li { margin-bottom: .75em; }
+  article blockquote { margin: 1.5em 0; border-left: .2em solid var(--place); padding-left: 1em; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="index.html" aria-label="Sambahsa home"><img src="sambahsa-logo.png" width="601" height="601" alt="">Sambahsa</a></h1>
+<nav>
+  <ul>
+    <li><a href="https://sambahsa.github.io/">Home</a></li>
+    <li><a href="https://sambahsa.github.io/dictionar/">Dictionary</a></li>
+    <li><a href="https://github.com/Sambahsa/">GitHub</a></li>
+    <li><a href="https://sambahsa.github.io/SambahsaForEnglishSpeakers/">Sambahsa for English Speakers course</a></li>
+  </ul>
+</nav>
+</header>
+<main class="bilingual">
+  <p><a href="http://sambahsa.pbworks.com/w/page/165891084/Sambahsas%20vantages">Original article source</a></p>
+  <input type="radio" name="language" id="english" checked autocomplete="off"><label for="english">English</label><input type="radio" name="language" id="french" autocomplete="off"><label for="french" lang="fr">Français</label>
+
+  <article lang="en">
+    <h2>Sambahsa: Architecture, Examples, and Singularity Among Auxiliary Languages</h2>
+    <p>Rather than assembling simplified Romance roots and uniform affixes like most international auxiliary languages (Esperanto, Ido, Interlingua), <strong>Sambahsa</strong> takes an approach closer to a constructed language with deep historical resonance: an architecture that is regular in its core principles, yet endowed with morphological and stylistic relief capable of carrying dense narratives.</p>
+    <h3>1. A Broader Lexical Spectrum Than a Western European Base</h3>
+    <ul>
+      <li><strong>Beyond Neo-Latin:</strong> Classical auxlangs rely mostly on a Romance/Germanic foundation with mechanical regularity.</li>
+      <li><strong>Indo-European Anchoring and Cross-Area Loans:</strong> The project builds on Indo-European roots and integrates loans attested across multiple regions (for example <em>kjiugnan</em>, <em>haya</em>, <em>gwit</em>, <em>annem</em>), making it possible to connect scholarly vocabulary, everyday lexemes, and borrowed terms more naturally without a patchwork effect.</li>
+    </ul>
+    <h3>2. Morphology, Ablaut, and Narrative Economy</h3>
+    <ul>
+      <li><strong>Verbal Ablaut in Service of Rhythm:</strong> Instead of piling on invariable endings, vowel alternations (<em>viniek</em>, <em>fiss</em>, <em>uperwohnden</em>, <em>smieg</em>) enable short, taut, expressive clauses, echoing the narrative relief of English, German, or Ancient Greek.</li>
+      <li><strong>Dual Verbal Path and Von Wahl's Rules:</strong> Alternation between synthetic forms (<em>ghohdim</em>) and analytic bare-stem forms (<em>io ghohd</em>) modulates register, while <strong>Von Wahl's rules</strong> (<em>decid</em> → <em>decis</em>, <em>permitt</em> → <em>permiss</em>) bridge the verbal stem and international derivatives built on the perfect stem.</li>
+      <li><strong>Concentrated Inflection and Euphonic Vocalization:</strong> Mandatory case inflection on article-pronouns (<em>is</em>, <em>iom</em>, <em>ei</em>, <em>ios</em>) preserves syntactic precision (<em>Ia gwena neict iom wir</em>), while <strong>euphonic vocalization</strong> (optional nominal/adjectival endings, akin to <em>i'rāb</em> in Literary Arabic) leaves room to choose between fluid prose and poetic cadence.</li>
+      <li><strong>Clitics and Possessive Agreement:</strong> Enclitics (<em>ghi</em>, <em>kwe</em>) fine-tune emphasis, and agreement of the possessive preposition (<em>os/as/es</em>, <em>om/am/em</em>) with the possessor resolves ambiguity without weighing down the noun phrase.</li>
+    </ul>
+    <h3>3. Etymological Orthography and Accentual Algebra</h3>
+    <ul>
+      <li><strong>Root Legibility:</strong> Spelling preserves morphological kinship rather than rewriting everything phonetically.</li>
+      <li><strong>Regressive Reading and Protective Markers:</strong> A deterministic accent rule (scanning backward from the end of the word to an accentuable syllable) absorbs diverse loans (<em>territorium</em>, <em>frontdeck</em>, <em>taslime</em>, <em>kierey</em>), while silent <em>h</em> (length/stress) and the digraphs <em>gh</em>, <em>bh</em>, <em>dh</em> (blocking palatalization) maintain a consistent mapping to the phonetic transcription (SPT).</li>
+    </ul>
+    <h3>4. Maturity in Fiction and Reading Threshold</h3>
+    <ul>
+      <li><strong>Doublets and Narrative Genres:</strong> With roughly 20,000 entries and stylistic doublets, the system targets contemporary thrillers, gothic locked-room drama, and epics alike.</li>
+      <li><strong>Coinages Under Plot Pressure:</strong> Productivity is tested in use—for example <em>nebhskrehb</em> (<span>skyscraper</span>), <em>blixbrev</em> (<span>email</span>), <em>ubklade</em> (<span>upload</span>), <em>WiswenWebh</em> (<span>the Web</span>), <em>dakrupadwl</em> (<span>tear-pond</span>), <em>hemcoct</em> (<span>homemade</span>), or <em>gakwehros</em> (<span>shady dealings/schemes</span>).</li>
+      <li><strong>Progressive Comprehension:</strong> In AI-assisted translation tests (including on open models), a first pass lands around 4/5, and fiction acts as a natural on-ramp before mastering grammatical subtleties.</li>
+    </ul>
+    <blockquote><p><strong>In one sentence:</strong> Sambahsa seeks a balance between systemic regularity and morphological density (ablaut, Von Wahl's rules, euphonic vocalization) where every decoded word reinforces the next reading.</p></blockquote>
+    <h2>Example: What Sambahsa Can Qualitatively Offer a Chinese Speaker—Without Claiming to Rival English Quantitatively</h2>
+    <h3>1. A Gateway to Indo-European Grammar Without the Weight of Exceptions</h3>
+    <p>This is probably the most concrete benefit. For a Chinese speaker, learning Indo-European languages (English, French, German) often hits a wall: arbitrary exceptions. Chinese has no conjugation, no grammatical gender, no declension, and no agreement; English has little of it, yet irregularly (<em>go/went</em>, <em>child/children</em>, <em>he/him</em>); French and German have much more.</p>
+    <p>Sambahsa offers Indo-European grammar in a purer form—cases, genders, ablaut, aspect—without arbitrary irregularities. A Chinese speaker who wants to understand how an inflected language works (what a case means, what a genitive is, how vowel ablaut organizes a verbal paradigm) finds a clean laboratory in Sambahsa. It is a metalinguistic payoff: after Sambahsa, English or French becomes more legible because the underlying logic has been grasped without being distracted by exceptions.</p>
+    <h3>2. A Structural Familiarity With Chinese That Classical Auxlangs Do Not Offer</h3>
+    <p>The Sambahsa Wikia article on the Sinosphere illustrates this well. Sambahsa has integrated Chinese loans (<em>kjiugnan</em>, <em>khanjis</em>) and, above all, shares two structural traits with Chinese that Esperanto or Interlingua do not:</p>
+    <ul>
+      <li><strong>Optional inflection on lexemes:</strong> Just as in Chinese, where words do not carry overt function markers, a Sambahsa noun can stay bare; grammatical function is carried by determiners. A Chinese speaker recognizes a lightness of the lexeme that feels familiar.</li>
+      <li><strong>Freedom of word order:</strong> Chinese uses word order and particles (<em>de</em>, <em>le</em>, <em>ba</em>) to mark functions; Sambahsa uses case on determiners. Neither language depends on a rigid order like English. A Chinese speaker used to shifting noun phrases for emphasis finds a tool in Sambahsa that allows it.</li>
+    </ul>
+    <p>Add neological productivity: Chinese compounds abundantly (<em>diànnǎo</em> = <span>electric brain</span>). Sambahsa does too (<em>Warwnsmandat</em>, <em>mandarimtihans</em>). A Chinese speaker is already trained in the compounding logic behind Sambahsa's lexicon—a direct cognitive transfer.</p>
+    <h3>3. Metalinguistic Awareness of Script and Phonology</h3>
+    <p>Chinese has a complex relationship with writing: characters are not phonetic, and learning to read is learning signs. Sambahsa, with its etymological yet regular orthography (regressive reading rule, protective markers <em>h</em>, <em>gh/bh/dh</em>), offers the inverse experience: a script transparent in pronunciation yet rich in etymological information. For a Chinese speaker, that is a discovery—you can have an orthography that preserves the silhouette of roots (much as characters preserve meaning) while remaining phonetically readable (which characters are not). It is a reflection exercise on what a writing system is.</p>
+    <h3>4. Access to Eurasian Civilization Through the Lexicon</h3>
+    <p>This is the most "humanistic" benefit. Sambahsa's lexicon is pan-Indo-European with Arabic, Turkic, Chinese, and Indonesian loans. For a well-read Chinese speaker, learning Sambahsa means discovering that words known from Chinese sit alongside PIE roots (<em>pater</em>, <em>gwit</em>, <em>annem</em>) and Arabic loans (<em>haya</em>, <em>taslime</em>) within a single coherent system. It is a way of seeing China as part of a Eurasian whole rather than a world apart. The Wikia article on the Sinosphere is exactly that: a text in Sambahsa about the Sinosphere that integrates Chinese vocabulary without exoticizing it—an intellectual experience that neither English (too Anglo-centered) nor Esperanto (too Neo-Latin) provides.</p>
+    <h3>5. A Different Relationship to Effort and Precision</h3>
+    <p>Chinese is a language where precision comes from context and compounding rather than inflection. Sambahsa adds precision through form: gender, case, aspect, register. For a Chinese speaker, it is an education in what inflection brings—the ability to state who does what to whom without relying on word order, to mark aspect (perfective/imperfective) without periphrasis, and to distinguish spoken register from literary register. That analytical skill is not innate for a speaker of an isolating language, and it has value in its own right.</p>
+    <h3>6. The "Community" Benefit: A Language Where Chinese Speakers Are Not at a Disadvantage</h3>
+    <p>This point is more subjective, yet real. In English or French, a Chinese speaker is cast as a learner facing native speakers, with all the imbalance that entails. In Sambahsa, no one is a native speaker: everyone is a learner, and Chinese loans are treated on equal footing with PIE roots. The case of Tetsusquared—a Singaporean who coins Sinitic-inflected terms from existing material—shows that Sambahsa lets a Chinese speaker be a creator in the language, not merely a user. That is a major qualitative difference from English, where a Chinese speaker rarely enriches the lexicon.</p>
+    <h3>Summary</h3>
+    <p>For a Chinese speaker, Sambahsa is not a tool for international communication (English remains unbeatable quantitatively). It is:</p>
+    <ul>
+      <li>A laboratory of Indo-European grammar without exceptions;</li>
+      <li>A language structurally familiar (light lexemes, flexible word order, compounding) yet typologically distinct (inflection concentrated on determiners);</li>
+      <li>A metalinguistic exercise in script and phonology;</li>
+      <li>A window onto Eurasia where China is a full participant, not peripheral;</li>
+      <li>A language where a Chinese speaker can be a creator, not a learner in an inferior position.</li>
+    </ul>
+    <p>It is an audience particularly well suited to Sambahsa: even more than a European, a cultured Chinese speaker can find grammatical defamiliarization without total cultural defamiliarization—and that may be its strongest qualitative argument.</p>
+    <h2>Conclusion</h2>
+    <p>Sambahsa does not ask the world to flatten itself to be understood; it asks the reader to step up a level—and rewards them on arrival.</p>
+    <blockquote><p>"Sambahsa does not resist the reader through opacity (arbitrary exceptions) but through density (productive morphology): every rich word decoded teaches a reusable rule. Difficulty here is an investment, not a toll."</p></blockquote>
+  </article>
+
+  <article lang="fr">
+    <h2>Sambahsa : architecture, exemples et singularité face aux langues auxiliaires</h2>
+    <p>Plutôt que d'assembler des racines romanes simplifiées et des affixes uniformes comme la plupart des langues auxiliaires internationales (espéranto, ido, interlingua), le <strong>sambahsa</strong> adopte une approche plus proche d'une langue construite à forte profondeur historique : une architecture régulière dans ses principes, mais dotée d'un relief morphologique et stylistique capable de porter des récits denses.</p>
+    <h3>1. Un spectre lexical plus large qu'un socle ouest-européen</h3>
+    <ul>
+      <li><strong>Au-delà du néo-latin :</strong> Les auxlangs classiques reposent surtout sur un fonds roman/germanique à régularité mécanique.</li>
+      <li><strong>Ancrage indo-européen et emprunts croisés :</strong> Le projet s'appuie sur le fonds indo-européen et intègre des emprunts attestés dans plusieurs aires (par exemple <em>kjiugnan</em>, <em>haya</em>, <em>gwit</em>, <em>annem</em>), ce qui permet de relier plus naturellement vocabulaire savant, lexique courant et termes d'emprunt sans effet de collage.</li>
+    </ul>
+    <h3>2. Morphologie, ablaut et économie narrative</h3>
+    <ul>
+      <li><strong>L'ablaut verbal au service du rythme :</strong> Plutôt que de multiplier les désinences invariables, les alternances vocaliques (<em>viniek</em>, <em>fiss</em>, <em>uperwohnden</em>, <em>smieg</em>) permettent des phrases brèves, tendues et expressives, proches du relief narratif de l'anglais, de l'allemand ou du grec ancien.</li>
+      <li><strong>Double voie verbale et règles de Von Wahl :</strong> L'alternance entre formes synthétiques (<em>ghohdim</em>) et analytiques à radical nu (<em>io ghohd</em>) module le registre, tandis que les <strong>règles de Von Wahl</strong> (<em>decid</em> → <em>decis</em>, <em>permitt</em> → <em>permiss</em>) assurent la jonction entre thème verbal et dérivés internationaux du parfait.</li>
+      <li><strong>Flexion concentrée et vocalisation euphonique :</strong> La déclinaison obligatoire sur les articles-pronoms (<em>is</em>, <em>iom</em>, <em>ei</em>, <em>ios</em>) maintient la précision syntaxique (<em>Ia gwena neict iom wir</em>), pendant que la <strong>vocalisation euphonique</strong> (désinences nominales/adjectivales facultatives, à la manière de l'<em>i'rāb</em> en arabe littéraire) laisse le choix entre prose fluide et cadence poétique.</li>
+      <li><strong>Clitiques et accord possessif :</strong> Les enclitiques (<em>ghi</em>, <em>kwe</em>) affinent l'emphase, et l'accord de la préposition possessive (<em>os/as/es</em>, <em>om/am/em</em>) avec le possesseur lève les ambiguïtés sans alourdir le groupe nominal.</li>
+    </ul>
+    <h3>3. Orthographe étymologique et algèbre accentuelle</h3>
+    <ul>
+      <li><strong>Lisibilité des racines :</strong> La graphie préserve la parenté morphologique des mots plutôt que de tout réécrire phonétiquement.</li>
+      <li><strong>Lecture régressive et marques de protection :</strong> Une règle accentuelle déterministe (remontée depuis la fin du mot jusqu'à une syllabe accentuable) absorbe des emprunts variés (<em>territorium</em>, <em>frontdeck</em>, <em>taslime</em>, <em>kierey</em>), tandis que le <em>h</em> silencieux (longueur/accent) et les digrammes <em>gh</em>, <em>bh</em>, <em>dh</em> (blocage de la palatalisation) maintiennent la correspondance avec la transcription phonétique (SPT).</li>
+    </ul>
+    <h3>4. Maturité en fiction et seuil de lecture</h3>
+    <ul>
+      <li><strong>Doublets et genres narratifs :</strong> Avec environ 20 000 entrées et des doublets stylistiques, le système vise aussi bien le thriller contemporain que le huis clos gothique ou l'épopée.</li>
+      <li><strong>Néologismes sous pression d'intrigue :</strong> La productivité se mesure à l'usage — par exemple <em>nebhskrehb</em> (<span>gratte-ciel</span>), <em>blixbrev</em> (<span>courriel</span>), <em>ubklade</em> (<span>téléversement</span>), <em>WiswenWebh</em> (<span>Web</span>), <em>dakrupadwl</em> (<span>étang-de-larme</span>), <em>hemcoct</em> (<span>fait-maison</span>) ou <em>gakwehros</em> (<span>magouilles</span>).</li>
+      <li><strong>Compréhension progressive :</strong> Sur des essais de traduction assistés par IA (y compris sur des modèles ouverts), la première passe tourne autour de 4/5, et la fiction sert de rampe d'entrée naturelle avant de maîtriser les finesses grammaticales.</li>
+    </ul>
+    <blockquote><p><strong>En une phrase :</strong> Le sambahsa cherche l'équilibre entre une régularité de système et une densité morphologique (ablaut, règles de Von Wahl, vocalisation euphonique) où chaque mot décodé renforce la lecture suivante.</p></blockquote>
+    <h2>Exemple : voici ce que le Sambahsa peut apporter qualitativement à un Chinois, sans prétendre rivaliser avec l'anglais sur le plan quantitatif.</h2>
+    <h3>1. Une porte d'entrée vers la grammaire indo-européenne, sans le poids des exceptions</h3>
+    <p>C'est probablement le bénéfice le plus concret. Pour un sinophone, l'apprentissage des langues indo-européennes (anglais, français, allemand) se heurte à un mur : les exceptions arbitraires. Le chinois n'a ni conjugaison, ni genre, ni déclinaison, ni accord ; l'anglais en a peu mais de manière irrégulière (<em>go/went</em>, <em>child/children</em>, <em>he/him</em>), le français et l'allemand beaucoup plus.</p>
+    <p>Le Sambahsa offre une grammaire indo-européenne à l'état pur : cas, genres, ablaut, aspect, mais sans irrégularités arbitraires. Un sinophone qui veut comprendre comment fonctionne une langue à flexion — ce que signifie un cas, ce qu'est un génitif, comment l'ablaut vocalique organise un paradigme verbal — trouve dans le Sambahsa un laboratoire propre. C'est un bénéfice métalinguistique : après le Sambahsa, l'anglais ou le français deviennent plus lisibles, parce qu'on a compris la logique sous-jacente sans être distrait par les exceptions.</p>
+    <h3>2. Une familiarité structurelle avec le chinois que les auxlangs classiques n'offrent pas</h3>
+    <p>C'est un point que, par exemple, l'article du Wikia Sambahsa sur la Sinosphère illustre bien. Le Sambahsa a intégré des emprunts chinois (<em>kjiugnan</em>, <em>khanjis</em>) et, surtout, il partage avec le chinois deux traits structurels que l'Esperanto ou l'Interlingua ne partagent pas :</p>
+    <ul>
+      <li><strong>La déclinaison facultative sur les lexèmes :</strong> comme en chinois, où les mots ne portent pas de marques de fonction, le nom Sambahsa reste nu ; la fonction est portée par les déterminants. Un sinophone retrouve une légèreté du lexème qu'il connaît.</li>
+      <li><strong>La liberté de l'ordre des mots :</strong> le chinois utilise l'ordre des mots et des particules (<em>de</em>, <em>le</em>, <em>ba</em>) pour marquer les fonctions ; le Sambahsa utilise les cas sur les déterminants. Les deux langues ne dépendent pas d'un ordre rigide comme l'anglais. Un sinophone qui a l'habitude de déplacer les groupes nominaux pour l'emphase trouve dans le Sambahsa un outil qui le lui permet.</li>
+    </ul>
+    <p>Ajoutons la productivité néologique : le chinois compose abondamment (<em>diànnǎo</em> = <span>cerveau électrique</span>). Le Sambahsa aussi (<em>Warwnsmandat</em>, <em>mandarimtihans</em>). Un sinophone est donc déjà entraîné à la logique de composition qui sous-tend le lexique Sambahsa — c'est un transfert cognitif direct.</p>
+    <h3>3. Une conscience métalinguistique de l'écriture et de la phonologie</h3>
+    <p>Le chinois entretient un rapport complexe à l'écriture : les caractères ne sont pas phonétiques, et l'apprentissage de la lecture est un apprentissage de signes. Le Sambahsa, avec son orthographe étymologique mais régulière (règle de lecture régressive, marques de protection <em>h</em>, <em>gh/bh/dh</em>), propose une expérience inverse : une écriture transparente à la prononciation mais riche en information étymologique. Pour un sinophone, c'est une découverte : on peut avoir une orthographe qui conserve la physionomie des racines (comme les caractères conservent le sens) tout en étant lisible phonétiquement (ce que les caractères ne sont pas). C'est un exercice de réflexion sur ce qu'est une écriture.</p>
+    <h3>4. Un accès à la civilisation eurasiatique par le lexique</h3>
+    <p>C'est le bénéfice le plus « humaniste ». Le lexique du Sambahsa est pan-indo-européen avec des emprunts arabes, turcs, chinois, indonésiens. Pour un sinophone cultivé, apprendre le Sambahsa, c'est découvrir que des mots qu'il connaît en chinois côtoient des racines PIE (<em>pater</em>, <em>gwit</em>, <em>annem</em>) et des emprunts arabes (<em>haya</em>, <em>taslime</em>) dans un même système cohérent. C'est une manière de voir la Chine comme partie d'un ensemble eurasiatique, pas comme un monde à part. L'article de Wikia sur la Sinosphère est exactement cela : un texte en Sambahsa qui parle de la Sinosphère en intégrant le vocabulaire chinois sans le folkloriser. C'est une expérience intellectuelle que ni l'anglais (trop anglo-centré) ni l'Esperanto (trop néo-latin) ne proposent.</p>
+    <h3>5. Un rapport différent à l'effort et à la précision</h3>
+    <p>Le chinois est une langue où la précision vient du contexte et de la composition, pas de la flexion. Le Sambahsa ajoute une précision par la forme : genre, cas, aspect, registre. Pour un sinophone, c'est un apprentissage de ce que la flexion apporte — la possibilité de dire qui fait quoi à qui sans dépendre de l'ordre, de marquer l'aspect (perfectif/imperfectif) sans périphrase, de distinguer le registre oral du registre littéraire. C'est une compétence analytique qui n'est pas innée pour un locuteur de langue isolante, et qui a une valeur en soi.</p>
+    <h3>6. Le bénéfice « communautaire » : une langue où le sinophone n'est pas en position d'infériorité</h3>
+    <p>C'est un point plus subjectif mais réel. Dans l'anglais ou le français, un sinophone est en position d'apprenant face à des locuteurs natifs, avec tout le déséquilibre que cela implique. Dans le Sambahsa, personne n'est natif : tout le monde est apprenant, et les emprunts chinois sont traités à égalité avec les racines PIE. Le cas de Tetsusquared — un Singapourien qui crée des sinitismes à partir de l'existant — montre que le Sambahsa permet à un sinophone d'être créateur dans la langue, pas seulement utilisateur. C'est une différence qualitative majeure par rapport à l'anglais, où un sinophone enrichit rarement le lexique.</p>
+    <h3>En résumé</h3>
+    <p>Pour un Chinois, le Sambahsa n'est pas un outil de communication internationale (l'anglais reste imbattable quantitativement). C'est :</p>
+    <ul>
+      <li>un laboratoire de grammaire indo-européenne sans exceptions ;</li>
+      <li>une langue structurellement familière (lexèmes légers, ordre libre, composition) mais typologiquement différente (flexion sur les déterminants) ;</li>
+      <li>un exercice de métalinguistique sur l'écriture et la phonologie ;</li>
+      <li>une fenêtre sur l'Eurasie où la Chine est partie prenante, pas périphérique ;</li>
+      <li>une langue où le sinophone est créateur, pas apprenant en position d'infériorité.</li>
+    </ul>
+    <p>C'est un public qui est particulièrement bien adapté au Sambahsa : plus encore qu'un Européen, un sinophone cultivé y trouve un dépaysement grammatical sans dépaysement culturel total — et c'est peut-être là son meilleur argument qualitatif.</p>
+    <h2>En conclusion :</h2>
+    <p>Le sambahsa ne demande pas au monde de s'aplatir pour être compris ; il demande au lecteur de monter d'un étage — et le récompense à l'arrivée.</p>
+    <blockquote><p>"Le sambahsa ne résiste pas au lecteur par opacité (exceptions arbitraires) mais par densité (morphologie productive) : chaque mot riche décodé enseigne une règle réutilisable. La difficulté y est un investissement, pas un péage."</p></blockquote>
+  </article>
+  <p><a href="index.html">← Sambahsa</a></p>
+</main>
+</body>
+</html>

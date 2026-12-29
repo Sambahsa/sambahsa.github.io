@@ -4,61 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Prythan Christian Fragments · Sambahsa</title>
-<meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/png" href="sambahsa-logo.png">
+<link rel="stylesheet" href="site.css">
+<meta name="robots" content="noindex, nofollow">
 <style>
-  :root {
-    color-scheme: light dark;
-    --paper: #fffaf1;
-    --ink: #302c27;
-    --link: #264f91;
-    --date: #973d22;
-    --language: #65418b;
-    --place: #00645b;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --paper: #191b1e;
-      --ink: #ede8dd;
-      --link: #a2caff;
-      --date: #ffb292;
-      --language: #d4baff;
-      --place: #89dacc;
-    }
-  }
-  body {
-    max-width: 64ch;
-    margin: 2rem auto;
-    padding: 0 1.2rem;
-    background: var(--paper);
-    color: var(--ink);
-    font: 1.125rem/1.65 Georgia, serif;
-  }
-  ul { padding-left: 1.2em; }
-  a { color: var(--link); text-underline-offset: .18em; }
-  a:hover { text-decoration-thickness: 2px; }
-  h1, h2, h3, h4 { line-height: 1.2; margin: 1.4em 0 .4em; }
-  h1 { display: flex; align-items: center; gap: .4em; margin-top: 0; font-size: clamp(1.75rem, 9vw, 2.25rem); }
-  h1 a {display:flex;flex:none}
-  .edition {font:1rem/1.45 Georgia,serif}
-  .page-title {font-size:1.35rem;margin:.65em 0 .3em}
-  h2 { font-size: 1.18em; }
-  p { margin: 0 0 1em; }
-  strong { color: var(--date); }
-  em { color: var(--language); }
-  span { color: var(--place); }
-
   html {scroll-padding-top:1rem}
   main, article, dd {overflow-wrap:anywhere}
-  h2 {margin:1.1em 0 .4em}
-  h1 img { width: 1.8em; height: auto; }
-  nav {margin:.6rem 0 .4rem;font-size:.94rem}
-  nav a, footer a {display:inline-block;margin-right:.9em}
+  main nav {margin:.6rem 0 .4rem;font-size:.94rem}
+  main nav a, footer a {display:inline-block;margin-right:.9em}
   article {border-top:1px solid color-mix(in srgb,var(--ink) 19%,transparent); padding:.65em 0}
   article h3 {margin:0 0 .35em;font-size:1em;font-weight:normal}
   h3 strong {margin-right:.75em}
   article p {margin:0 0 .25em}
-  article > p {display:grid;grid-template-columns:6rem 1fr}
+  article > p {display:grid;grid-template-columns:6.5rem minmax(0, 1fr)}
   .label {font:small-caps 0.86em Georgia,serif;letter-spacing:.065em;display:block;margin-bottom:.16em}
   .sam {color:var(--place);font-size:1em}
   .gr {font-size:.96em}
@@ -86,10 +44,10 @@
   .concordance a {display:inline-block;margin-right:.45em}
   .concordance tr {break-inside:avoid}
   .concordance tr:target {background:color-mix(in srgb,var(--place) 9%,transparent)}
-  .concordance {overflow-wrap:normal}
+  .concordance {overflow-wrap: normal}
   .concordance tbody em, .concordance td:nth-child(2), .concordance a {white-space:nowrap}
   .concordance :where(th:nth-child(-n+2)) {width:21%}
-  @media(max-width:34rem) {
+  @media(max-width:40rem) {
     .concordance {font-size:.95rem}
     .concordance :is(thead,tbody) {display:block}
     .concordance tr {display:grid;grid-template-columns:1fr 1fr;column-gap:1em;padding:.4em 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
@@ -104,10 +62,9 @@
   .concordance .extra b {color:var(--date);font-weight:normal}
   .concordance small {font-size:.89em}
   #lookup {margin:.45em 0;font-size:.92em}
-  #lookup input {font:inherit;color:inherit;background:var(--paper);border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);padding:.18em .4em;width:15em;max-width:70%}
+  #lookup input {font:inherit;color:inherit;background:var(--paper);border:1px solid var(--link);padding:.18em .4em;width:15em;max-width:70%}
   #rescue {margin:.7em 0}
   @media(max-width:34rem) {
-    body {padding:0 1.2rem}
     article > p {display:block}
     .label {display:inline;margin-right:.6em}
     article p {margin-bottom:.45em}
@@ -115,13 +72,22 @@
 </style>
 </head>
 <body id="top">
-<h1><a href="index.html" aria-label="Sambahsa home"><img src="sambahsa-logo.png" width="601" height="601" alt=""></a>Sambahsa</h1>
-<div class="edition">
-<h2 class="page-title">The Prythan Christian Fragments</h2>
-<p class="small"><span>Upper Euphrates, Armenian Highlands</span> · <strong>Fourth–fifth centuries CE</strong></p>
-<p class="small">The longest fragment preserves the prayers over the cup and the broken bread, followed by the thanksgiving after the meal. The shorter fragments contain passages from the Gospels and the apostolic letters. The Sambahsa text is printed in modern spelling.</p>
-<nav aria-label="Readings"><a href="#d9">Didache 9</a><a href="#d10">Didache 10</a><a href="#gospels">Gospels</a><a href="#letters">Apostolic readings</a><a href="#concordance">Concordance</a><a href="#sources">Sources</a></nav>
+<header>
+<h1><a href="index.html" aria-label="Sambahsa home"><img src="sambahsa-logo.png" width="601" height="601" alt="">Sambahsa</a></h1>
+<nav>
+  <ul>
+    <li><a href="https://sambahsa.github.io/">Home</a></li>
+    <li><a href="https://sambahsa.github.io/dictionar/">Dictionary</a></li>
+    <li><a href="https://github.com/Sambahsa/">GitHub</a></li>
+    <li><a href="https://sambahsa.github.io/SambahsaForEnglishSpeakers/">Sambahsa for English Speakers course</a></li>
+  </ul>
+</nav>
+</header>
 <main>
+<h2>The Prythan Christian Fragments</h2>
+<p class="small"><span>Upper Euphrates, Armenian Highlands</span> · <strong>Fourth–fifth centuries CE</strong></p>
+<p class="small">The longest fragment preserves the prayers over the cup and the broken bread, followed by the thanksgiving after the meal. The shorter fragments contain passages from the Gospels and the apostolic letters.</p>
+<nav aria-label="Readings"><a href="#d9">Didache 9</a><a href="#d10">Didache 10</a><a href="#gospels">Gospels</a><a href="#letters">Apostolic readings</a><a href="#concordance">Concordance</a><a href="#sources">Reading notes</a></nav>
 <h2 id="d9">I. Didache 9</h2>
 <article id="v9-1">
 <h3><strong>Didache 9.1</strong>The thanksgiving</h3>
@@ -130,7 +96,7 @@
 <p><b class="label">English</b>Now concerning the thanksgiving, give thanks thus.</p>
 <details><summary>Notes</summary>
 <p>The noun <i>suagwehrden</i> takes <i>-en</i> and the plural command <i>suagwehrdte</i> takes <i>-te</i>. Both share <i>sua-</i> “well” and <i>gwehrd</i> “sing in praise”. An older independent <i>∗gwehr</i> “praise” remains conjectural.</p>
-<p><a href="#memory">Compare 1 Corinthians 11.24</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#memory">Compare 1 Corinthians 11.24</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v9-2">
@@ -140,8 +106,8 @@
 <p><b class="label">English</b>First, concerning the cup. We thank thee, our father, for the holy vine of David thy servant, which thou didst make known to us through Jesus thy servant. To thee the glory unto the ages.</p>
 <details><summary>Notes</summary>
 <p>Greek <i>pais</i> can mean “child” or “servant”. The translator uses <i>sloug</i> for both Dawid and Yesus. In <i>suagwehrdmos tib</i>, <i>-mos</i> marks the speakers as plural and <i>tib</i> “to thee” addresses one person.</p>
-<p><i>Yesus</i> retains the final <i>-s</i> of Greek <i>Iēsous</i> even where the Greek has <i>Iēsou</i>. The <i>e</i> in <i>Yesus</i> corresponds to Greek <i>ē</i> where Classical Armenian <i>Yisus</i> has <i>i</i>. The spelling alone cannot date the borrowing. Initial <i>Y</i> represents the sound of <i>y</i> in “yes”. Modern Sambahsa <i>Jesus</i> begins with /ʒ/, as in French <i>jour</i>.</p>
-<p><a href="#cup">Compare Luke 22.20b</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><i>Yesus</i> retains the final <i>-s</i> of Greek <i>Iēsous</i> even where the Greek has <i>Iēsou</i>. The <i>e</i> in <i>Yesus</i> corresponds to Greek <i>ē</i> where Classical Armenian <i>Yisus</i> has <i>i</i>. The spelling alone cannot date the borrowing. Initial <i>Y</i> represents the sound of <i>y</i> in “yes”.</p>
+<p><a href="#cup">Compare Luke 22.20b</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v9-3">
@@ -151,7 +117,7 @@
 <p><b class="label">English</b>And concerning the broken piece. We thank thee, our father, for the life and knowledge which thou didst make known to us through Jesus thy servant. To thee the glory unto the ages.</p>
 <details><summary>Notes</summary>
 <p>Neither <i>klasma</i> nor <i>dresk</i> specifies bread. Both name the piece broken off. Greek <i>gnōsis</i> and Sambahsa <i>gnohsa</i> share the root for knowing.</p>
-<p><a href="#bread">Compare John 6.48</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#bread">Compare John 6.48</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v9-4">
@@ -163,7 +129,7 @@
 <p>Greek changes from the participle <i>synakhthen</i> to the imperative <i>synakhthētō</i>. Sambahsa uses <i>kwaht</i> twice, adding <i>estu</i> the second time to express the wish.</p>
 <p>In <i>oiskal</i> “assembly”, <i>ois-</i> and <i>kal</i> “call” name the people summoned together. The verb <i>ehngw</i> “anoint” has the past stem <i>ohngw</i>. The ending of <i>ohngwn</i> “anointed” remains uncertain.</p>
 <p>The participle <i>diaspohrt</i> “scattered” shows the change from <i>eh</i> to <i>oh</i> in <i>diaspehr</i>. Its final <i>-t</i> recurs in <i>kwaht</i> “gathered”.</p>
-<p><a href="#rock">Compare Matthew 16.18b</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#rock">Compare Matthew 16.18b</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v9-5">
@@ -173,7 +139,7 @@
 <p><b class="label">English</b>Let no one eat or drink of your thanksgiving except those dipped into the name of the lord. For concerning this also the lord has said, “Do not give what is holy to the dogs.”</p>
 <details><summary>Notes</summary>
 <p>In <i>i tohngen</i> “those dipped”, the participle of <i>tehng</i> “dip” stands alone as a noun. The <i>suagwehrden</i> of 9.1 names an act of thanks. Here it names what the participants eat and drink.</p>
-<p><a href="#baptism">Compare Matthew 28.19b</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#baptism">Compare Matthew 28.19b</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <h2 id="d10">II. Didache 10</h2>
@@ -184,7 +150,7 @@
 <p><b class="label">English</b>After you have been filled, give thanks thus.</p>
 <details><summary>Notes</summary>
 <p>Greek <i>meta</i> takes an infinitive with the article, <i>to emplēsthēnai</i>. Sambahsa makes the subject explicit in a clause, <i>pos od yu ste pleht</i> “after you have been filled”.</p>
-<p><a href="#v9-1">Compare Didache 9.1</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v9-1">Compare Didache 9.1</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v10-2">
@@ -194,7 +160,7 @@
 <p><b class="label">English</b>We thank thee, holy father, for thy holy name, which thou didst cause to dwell in our hearts, and for knowledge and faith and immortality, which thou didst make known to us through Jesus thy servant. To thee the glory unto the ages.</p>
 <details><summary>Notes</summary>
 <p>Greek <i>kateskēnōsas</i> “thou didst cause to dwell” becomes <i>dehst</i>, from <i>deh</i> “put, establish”. In <i>beiden</i> “faith”, the sense of <i>beid</i> “agree” extends to trust.</p>
-<p><a href="#love">Compare 1 Corinthians 13.13</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#love">Compare 1 Corinthians 13.13</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v10-3">
@@ -203,9 +169,9 @@
 <p class="sam"><b class="label">Sambahsa</b>Tu, demspoti, qui waldhs vasya, kwohr vasya ob tien nam. Tu dahst pitu ed pohmen im anghens pro brugos, ke i suagwehrdent tib. Bet nos tu mohgh ansuic pitu ed pohmen ed aiwic gwit per tien sloug.</p>
 <p><b class="label">English</b>Thou, master who rulest over all, didst create all things for the sake of thy name. Thou gavest food and drink to men for enjoyment, that they might thank thee. But to us thou didst grant spiritual food and drink and eternal life through thy servant.</p>
 <details><summary>Notes</summary>
-<p>Greek <i>despotēs</i> (vocative <i>despota</i>) and <i>demspoti</i> share the older sense “master of the house”. Here the whole of creation is his domain. In <a href="#v10-5">10.5</a> the prayer turns to <i>kyrie</i>, rendered simply <i>poti</i>.</p>
-<p>For ordinary food the prayer pairs <i>edōkas</i> with <i>dahst</i> “thou gavest”. For spiritual food it pairs <i>ekharisō</i> with <i>mohgh</i> “thou didst grant”. The noun <i>pohmen</i> adds <i>-men</i> to <i>poh</i> “drink” to name what is drunk.</p>
-<p><a href="#mystery">Compare Ephesians 1.9a, 10a</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p>Greek <i>despotēs</i> (vocative <i>despota</i>) and <i>demspoti</i> share the older sense “master of the house”. In <a href="#v10-5">10.5</a> the Greek vocative <i>kyrie</i> corresponds to <i>poti</i>.</p>
+<p>The phrase <i>pitu ed pohmen</i> “food and drink” occurs twice. The first occurrence follows <i>dahst</i> “thou gavest” (Greek <i>edōkas</i>). The second follows <i>mohgh</i> “thou didst grant” (Greek <i>ekharisō</i>) and takes the modifier <i>ansuic</i>. The noun <i>pohmen</i> adds <i>-men</i> to <i>poh</i> “drink” to name what is drunk.</p>
+<p><a href="#mystery">Compare Ephesians 1.9a, 10a</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v10-4">
@@ -215,7 +181,7 @@
 <p><b class="label">English</b>Before all things we thank thee, for thou art mighty. To thee the glory unto the ages.</p>
 <details><summary>Notes</summary>
 <p>Both <i>soi hē doxa</i> and <i>tib id klewos</i> omit the verb. In <i>do ia aiws</i> “unto the ages”, the plural of <i>aiw</i> preserves the plural of Greek <i>aiōn</i>.</p>
-<p><a href="#v9-2">Compare Didache 9.2</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v9-2">Compare Didache 9.2</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v10-5">
@@ -226,7 +192,7 @@
 <details><summary>Notes</summary>
 <p>One <i>kay</i> “in order to” governs both <i>behrge</i> “deliver” and <i>kwehre</i> “make”. The next command is <i>kwah</i> “gather”. The participle <i>iseriht</i> “made holy” refers back to <i>oiskal</i> across the phrase about the four winds. In <i>isereih</i>, the suffix <i>-eih</i> turns <i>iser</i> “holy” into “make holy”.</p>
 <p>For <i>rhysasthai</i>, see <a href="#rescue">the note on deliverance</a>.</p>
-<p><a href="#v9-4">Compare Didache 9.4</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v9-4">Compare Didache 9.4</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v10-6">
@@ -235,9 +201,9 @@
 <p class="sam"><b class="label">Sambahsa</b>Gwehmtu id grace ed dehntu tod gwitu. Hosanna ei div os Dawid! Sei semanghen est iser, gwehmtu. Sei semanghen ne est, se pischmantu. Maran atha. Amen.</p>
 <p><b class="label">English</b>Let grace come and let this world pass away. Hosanna to the god of David! If anyone is holy, let them come. If anyone is not, let them repent. Maran atha. Amen.</p>
 <details><summary>Notes</summary>
-<p>The ending <i>-u</i> in <i>gwehmtu</i> marks a third-person imperative. The same form serves both for the coming of grace and for the invitation to whoever is holy. The closing appeal <i>Maran atha</i> is Aramaic.</p>
-<p>The choice of <i>gwitu</i> “the world of the living” gives <i>kosmos</i> a specifically human sense here. Compare <i>gwit</i> “life” in <a href="#v10-3">10.3</a>.</p>
-<p><a href="#father">Compare Matthew 6.9–10</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p>The ending <i>-u</i> in <i>gwehmtu</i> marks a third-person imperative. The first occurrence precedes its subject, <i>id grace</i>. The second follows a conditional clause introduced by <i>sei</i> “if”. The closing phrase <i>Maran atha</i> is Aramaic.</p>
+<p>The translator renders Greek <i>kosmos</i> with <i>gwitu</i>. Compare <i>gwit</i> “life” in <a href="#v10-3">10.3</a>.</p>
+<p><a href="#father">Compare Matthew 6.9–10</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="v10-7">
@@ -247,7 +213,7 @@
 <p><b class="label">English</b>But let the prophets give thanks as much as they wish.</p>
 <details><summary>Notes</summary>
 <p>The plural <i>lasste</i> addresses the assembly, while <i>volent</i> has the prophets as its subject. Compare the noun <i>vol</i> in <a href="#seek">John 5.30</a>. The agent noun <i>probahtor</i> joins <i>pro-</i> and <i>bah</i> “speak” on the model of <i>dehtor</i> “founder” and <i>weghtor</i> “driver”.</p>
-<p><a href="#v9-1">Compare Didache 9.1</a> · <a href="https://verbaipsa.org/antike/didache/">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v9-1">Compare Didache 9.1</a> · <a href="https://verbaipsa.org/antike/didache/">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <h2 id="gospels">III. Fragments of the Gospels</h2><p class="small"><em>Sell Novs</em> · “good tidings”, with plural <em>novs</em>.</p>
@@ -259,7 +225,7 @@
 <details><summary>Notes</summary>
 <p>The forms <i>inkap</i> and <i>inkapem</i> “beginning” recall Latin <i>incipiō</i> “begin”, from <i>in-</i> and <i>capiō</i> “take”. Sambahsa also has <i>kap</i> “catch”, so the resemblance alone cannot establish borrowing.</p>
 <p>The past <i>wik</i> of <i>weik</i> “dwell” shows the same vowel change as <i>dik</i> from <i>deik</i> in <a href="#v9-2">Didache 9.2</a>. John’s <i>sarx</i> is <i>krew</i> “flesh”. Paul’s word over the bread is <i>sōma</i>, rendered <i>corpos</i> “body”.</p>
-<p><a href="#memory">Compare 1 Corinthians 11.24</a> · <a href="https://biblehub.com/wh/john/1.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#memory">Compare 1 Corinthians 11.24</a> · <a href="https://biblehub.com/wh/john/1.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="mercy">
@@ -269,7 +235,7 @@
 <p><b class="label">English</b>Blessed are the merciful, for they shall be shown mercy. Blessed are the pure in heart, for they shall see god.</p>
 <details><summary>Notes</summary>
 <p>Greek <i>eleēthēsontai</i> is a future passive. Sambahsa turns it into an active phrase, <i>sient primes mildet</i> “they will receive pity”. The echo of <i>mild</i> in <i>mildet</i> preserves the link between <i>eleēmones</i> and <i>eleēthēsontai</i>.</p>
-<p><a href="#v10-2">Compare Didache 10.2</a> · <a href="https://biblehub.com/wh/matthew/5.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v10-2">Compare Didache 10.2</a> · <a href="https://biblehub.com/wh/matthew/5.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="father">
@@ -279,7 +245,7 @@
 <p><b class="label">English</b>Pray, then, in this way. Our father in the heavens, hallowed be thy name. Thy kingdom come. Thy will be done, as in heaven, so also upon earth.</p>
 <details><summary>Notes</summary>
 <p>The plural <i>-te</i> of <i>mehldte</i> addresses the disciples. The prayer then turns to one addressee, repeating <i>tien</i> three times for Greek <i>sou</i>. Compare <i>tien vol</i> with <i>mien wi vol</i> in <a href="#seek">John 5.30</a>.</p>
-<p><a href="#v10-6">Compare Didache 10.6</a> · <a href="https://biblehub.com/wh/matthew/6.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v10-6">Compare Didache 10.6</a> · <a href="https://biblehub.com/wh/matthew/6.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="rock">
@@ -289,7 +255,7 @@
 <p><b class="label">English</b>… and on this rock I will build my church …</p>
 <details><summary>Notes</summary>
 <p>The single verb <i>oikodomēsō</i> “I shall build” becomes <i>siem struge</i>. The auxiliary <i>siem</i> carries tense and person, leaving <i>struge</i> in the infinitive.</p>
-<p><a href="#household">Compare 1 Timothy 3.15b</a> · <a href="https://biblehub.com/wh/matthew/16.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#household">Compare 1 Timothy 3.15b</a> · <a href="https://biblehub.com/wh/matthew/16.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="heart-soul">
@@ -300,7 +266,7 @@
 <details><summary>Notes</summary>
 <p>Matthew repeats <i>en holēi</i> with each noun. The Prythan version brings the possessive inside the repeated phrase, <i>in tien hol</i>.</p>
 <p>For <i>kerd</i> in the plural see <a href="#v10-2">Didache 10.2</a>. On the distinction between <i>mehn</i> and <i>ment</i> see <a href="#thinking">Ephesians 4.17–18</a>.</p>
-<p><a href="#whole-person">Compare 1 Thessalonians 5.23b</a> · <a href="https://biblehub.com/wh/matthew/22.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#whole-person">Compare 1 Thessalonians 5.23b</a> · <a href="https://biblehub.com/wh/matthew/22.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="seek">
@@ -311,7 +277,7 @@
 <details><summary>Notes</summary>
 <p>The verb <i>eiskwo</i> “I seek” governs both occurrences of <i>vol</i> “will”. The adjective <i>wi</i> “own” gives <i>mien wi vol</i> its emphasis. Compare <i>tien vol</i> in <a href="#father">Matthew 6.10</a> and the verb <i>volent</i> “they wish” in <a href="#v10-7">Didache 10.7</a>.</p>
 <p>The shift from sifting to judging in <i>kreih</i> parallels the history of <a href="https://en.wiktionary.org/wiki/%CE%BA%CF%81%CE%AF%CE%BD%CF%89#Ancient_Greek"><i>krinō</i></a>. Both languages keep the verb and its noun together, <i>krinō</i> and <i>krisis</i>, <i>kreihm</i> and <i>kreihsa</i>.</p>
-<p><a href="https://biblehub.com/wh/john/5.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="https://biblehub.com/wh/john/5.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="bread">
@@ -321,7 +287,7 @@
 <p><b class="label">English</b>I am the bread of life.</p>
 <details><summary>Notes</summary>
 <p>In <i>id dvan ios gwit</i>, <i>ios</i> combines the genitive with the definite article, corresponding to Greek <i>tēs</i>. The English “bread of life” leaves the second article unexpressed.</p>
-<p><a href="#v9-3">Compare Didache 9.3</a> · <a href="https://biblehub.com/wh/john/6.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v9-3">Compare Didache 9.3</a> · <a href="https://biblehub.com/wh/john/6.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="cup">
@@ -331,7 +297,7 @@
 <p><b class="label">English</b>… This cup is the new covenant in my blood, poured out for you.</p>
 <details><summary>Notes</summary>
 <p>The ordinary sense of <i>boidos</i> is “agreement”. Its use for <i>diathēkē</i> “covenant” recalls <i>beid</i> “agree” and <i>beiden</i> “faith”. The participle <i>sikwt</i> “poured out” uses the past stem <i>sikw</i> of <i>sinekw</i> “pour out”.</p>
-<p><a href="#memory">Compare 1 Corinthians 11.24</a> · <a href="https://biblehub.com/wh/luke/22.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#memory">Compare 1 Corinthians 11.24</a> · <a href="https://biblehub.com/wh/luke/22.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="baptism">
@@ -340,8 +306,8 @@
 <p class="sam"><b class="label">Sambahsa</b>… tehngend i do id nam ios pater ed ios sunu ed ios iser ansu …</p>
 <p><b class="label">English</b>… dipping them into the name of the father and of the son and of the holy spirit …</p>
 <details><summary>Notes</summary>
-<p>The active participle <i>tehngend</i> “dipping” contrasts with passive <i>tohngen</i> “dipped” in Didache 9.5. The verb describes immersion, though Didache 7.3 also permits pouring water over the head.</p>
-<p><a href="#v9-5">Compare Didache 9.5</a> · <a href="https://biblehub.com/wh/matthew/28.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p>The active participle <i>tehngend</i> “dipping” contrasts with passive <i>tohngen</i> “dipped” in Didache 9.5.</p>
+<p><a href="#v9-5">Compare Didache 9.5</a> · <a href="https://biblehub.com/wh/matthew/28.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <h2 id="letters">IV. Apostolic readings</h2>
@@ -351,10 +317,10 @@
 <p class="sam"><b class="label">Sambahsa</b>Nu, tohmen prabh per beiden, smad habe pace con div per nies poti Yesus ohngwn …</p>
 <p><b class="label">English</b>Having therefore been justified by faith, let us have peace with god through our lord Jesus christ …</p>
 <details><summary>Notes</summary>
-<p>The participle <i>tohmen</i> from <i>tehm</i> “deem” takes the adjective <i>prabh</i> “right, fair”. Together they interpret <i>dikaiōthentes</i> as “reckoned righteous”.</p>
+<p>The participle <i>tohmen</i> from <i>tehm</i> “deem” takes the adjective <i>prabh</i> “right, fair”. The two words <i>tohmen prabh</i> correspond to a single Greek passive participle, <i>dikaiōthentes</i>.</p>
 <p>The Greek text here reads <i>ekhōmen</i> “let us have”, expressed by <i>smad</i> with the infinitive <i>habe</i>. Compare the indicative <i>ekhomen</i> “we have” in <a href="#christ-mind">1 Corinthians 2.16</a>.</p>
-<p>After <i>dia</i> “through”, <i>kyriou</i>, <i>Iēsou</i> and <i>khristou</i> all stand in the genitive. <i>Iēsou khristou</i> identifies the person called <i>tou kyriou hēmōn</i> “our lord”. In <i>per nies poti Yesus ohngwn</i>, <i>nies</i> carries the possessive sense of <i>hēmōn</i>. Compare the reversed order in <a href="https://biblehub.com/wh/romans/1.htm">Romans 1.4</a>, <i>Iēsou khristou tou kyriou hēmōn</i>.</p>
-<p><a href="#v10-2">Compare Didache 10.2</a> · <a href="https://biblehub.com/wh/romans/5.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p>After <i>dia</i> “through”, <i>kyriou</i>, <i>Iēsou</i> and <i>khristou</i> all stand in the genitive. <i>Iēsou khristou</i> stands in apposition to <i>tou kyriou hēmōn</i> “our lord”. In <i>per nies poti Yesus ohngwn</i>, <i>nies</i> carries the possessive sense of <i>hēmōn</i>. Compare the reversed order in <a href="https://biblehub.com/wh/romans/1.htm">Romans 1.4</a>, <i>Iēsou khristou tou kyriou hēmōn</i>.</p>
+<p><a href="#v10-2">Compare Didache 10.2</a> · <a href="https://biblehub.com/wh/romans/5.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="christ-mind">
@@ -364,7 +330,7 @@
 <p><b class="label">English</b>… but we have the mind of christ.</p>
 <details><summary>Notes</summary>
 <p>Both <i>ekhomen</i> and <i>habmos</i> already mark the first person plural. The explicit pronouns <i>hēmeis</i> and <i>wey</i> give “we” emphasis. Greek <i>noun</i> is the accusative of <i>nous</i>.</p>
-<p><a href="#praying">Compare 1 Corinthians 14.14–15</a> · <a href="https://biblehub.com/wh/1_corinthians/2.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#praying">Compare 1 Corinthians 14.14–15</a> · <a href="https://biblehub.com/wh/1_corinthians/2.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="memory">
@@ -374,7 +340,7 @@
 <p><b class="label">English</b>And having given thanks, he broke it and said, “This is my body, which is for you. Do this in remembrance of me.”</p>
 <details><summary>Notes</summary>
 <p>The ending <i>-us</i> in <i>suagwehrdus</i> marks an active past participle. Like <i>eukharistēsas</i>, it places the thanksgiving before the breaking of bread. The noun <i>mehmen</i> shares its stem with the imperative <i>mehm</i> in Didache 10.5.</p>
-<p><a href="#v10-5">Compare Didache 10.5</a> · <a href="https://biblehub.com/wh/1_corinthians/11.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v10-5">Compare Didache 10.5</a> · <a href="https://biblehub.com/wh/1_corinthians/11.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="love">
@@ -384,7 +350,7 @@
 <p><b class="label">English</b>Now there remain faith, hope, love, these three. But the greatest of these is love.</p>
 <details><summary>Notes</summary>
 <p>The list resolves two grammatical ambiguities. <i>Speh</i> can also be a verb, and <i>liubh</i> is also the past stem of <i>lieubh</i>. Here both stand alongside the noun <i>beiden</i>.</p>
-<p><a href="#v10-2">Compare Didache 10.2</a> · <a href="https://biblehub.com/wh/1_corinthians/13.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v10-2">Compare Didache 10.2</a> · <a href="https://biblehub.com/wh/1_corinthians/13.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="praying">
@@ -395,7 +361,7 @@
 <details><summary>Notes</summary>
 <p>In <i>aunkarpst</i> “fruitless”, <i>aun-</i> “without” attaches to <i>karpst</i> “fruit harvest”, here “yield”. Compare <i>aunberd</i> “beardless”.</p>
 <p>Greek changes from nominative <i>nous</i> to dative <i>noi</i>. Sambahsa keeps <i>ment</i> unchanged and uses <i>med</i> to mark the means of prayer or song.</p>
-<p><a href="#thinking">Compare Ephesians 4.17b–18a</a> · <a href="https://biblehub.com/wh/1_corinthians/14.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#thinking">Compare Ephesians 4.17b–18a</a> · <a href="https://biblehub.com/wh/1_corinthians/14.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="rising">
@@ -405,7 +371,7 @@
 <p><b class="label">English</b>For since through a man came death, through a man also comes the resurrection of the dead.</p>
 <details><summary>Notes</summary>
 <p>Neither version supplies a finite verb. The noun <i>ubstahsa</i> mirrors the structure of <i>anastasis</i> with <i>ub</i> “up”, <i>stah</i> “stand” and the action suffix <i>-sa</i>.</p>
-<p><a href="#word">Compare John 1.1, 14a</a> · <a href="https://biblehub.com/wh/1_corinthians/15.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#word">Compare John 1.1, 14a</a> · <a href="https://biblehub.com/wh/1_corinthians/15.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="mystery">
@@ -414,8 +380,8 @@
 <p class="sam"><b class="label">Sambahsa</b>Deikus nos id rouna os sien vol … do id woiknomia ios plenitude om tids …</p>
 <p><b class="label">English</b>Having made known to us the mystery of his will … for the ordering of the fullness of the times …</p>
 <details><summary>Notes</summary>
-<p>The participle <i>deikus</i> “having shown” and the <i>dik</i> of Didache 9.2 are forms of <i>deik</i>. Both render forms of Greek <i>gnōrizō</i>. The possessive <i>sien</i> refers back to the one revealing his own will. The first element of <i>woiknomia</i> recalls <i>woik</i> “household” in <a href="#citizens">Ephesians 2.19</a>. The formation of the second element is uncertain.</p>
-<p><a href="#citizens">Compare Ephesians 2.19b</a> · <a href="https://biblehub.com/wh/ephesians/1.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p>The participle <i>deikus</i> “having shown” and the <i>dik</i> of Didache 9.2 are forms of <i>deik</i>. Both render forms of Greek <i>gnōrizō</i>. In <i>os sien vol</i>, the possessive <i>sien</i> precedes the noun <i>vol</i>. The first element of <i>woiknomia</i> recalls <i>woik</i> “household” in <a href="#citizens">Ephesians 2.19</a>. The formation of the second element is uncertain.</p>
+<p><a href="#citizens">Compare Ephesians 2.19b</a> · <a href="https://biblehub.com/wh/ephesians/1.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="citizens">
@@ -425,7 +391,7 @@
 <p><b class="label">English</b>… but you are fellow citizens with the holy ones and members of the household of god …</p>
 <details><summary>Notes</summary>
 <p>The Greek adjective <i>oikeioi</i> denotes members of a household. Sambahsa expresses membership with <i>ud</i> “from” and the noun <i>woik</i>.</p>
-<p><a href="#household">Compare 1 Timothy 3.15b</a> · <a href="https://biblehub.com/wh/ephesians/2.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#household">Compare 1 Timothy 3.15b</a> · <a href="https://biblehub.com/wh/ephesians/2.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="thinking">
@@ -436,7 +402,7 @@
 <details><summary>Notes</summary>
 <p>Greek <i>noos</i> is the genitive of <i>nous</i>, while <i>dianoiai</i> is the dative of <i>dianoia</i>. The senses of <i>nous</i> and its derivative <i>dianoia</i> overlap. Here <i>ment</i> names the mind and <i>mehn</i> its activity. The latter also serves as the verb “think”.</p>
 <p>The reading <i>tuichet</i> “emptiness” suggests a noun formed from <i>tuich</i> “empty” with <i>-et</i>.</p>
-<p><a href="#christ-mind">Compare 1 Corinthians 2.16b</a> · <a href="https://biblehub.com/wh/ephesians/4.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#christ-mind">Compare 1 Corinthians 2.16b</a> · <a href="https://biblehub.com/wh/ephesians/4.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="whole-person">
@@ -446,7 +412,7 @@
 <p><b class="label">English</b>… and may your spirit and soul and body be kept whole, without blame, at the coming of our lord Jesus christ.</p>
 <details><summary>Notes</summary>
 <p>One <i>hymōn</i> “your” governs three nouns, and the verb <i>tērētheiē</i> remains singular. Sambahsa likewise uses one <i>vies</i> and a singular <i>estu</i>.</p>
-<p><a href="#heart-soul">Compare Matthew 22.37</a> · <a href="https://biblehub.com/wh/1_thessalonians/5.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#heart-soul">Compare Matthew 22.37</a> · <a href="https://biblehub.com/wh/1_thessalonians/5.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="household">
@@ -456,7 +422,7 @@
 <p><b class="label">English</b>… in the household of god … which is the church of the living god, the pillar and foundation of the truth …</p>
 <details><summary>Notes</summary>
 <p>The initial <i>w</i> of <i>woik</i> corresponds to a sound lost in Greek <i>oikos</i>. The noun <i>druve</i> “truth, reality” belongs with the adjective <i>druv</i> “true”.</p>
-<p><a href="#v9-4">Compare Didache 9.4</a> · <a href="https://biblehub.com/wh/1_timothy/3.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#v9-4">Compare Didache 9.4</a> · <a href="https://biblehub.com/wh/1_timothy/3.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="offering">
@@ -466,7 +432,7 @@
 <p><b class="label">English</b>By that will we have been made holy through the offering of the body of Jesus christ once for all.</p>
 <details><summary>Notes</summary>
 <p>The suffix <i>-en</i> turns <i>adbehr</i> “make an offering” into <i>adbehren</i>. The root <i>behr</i> “carry” links this noun with <i>uperbehren</i> just as Greek <i>pherō</i> links <i>prosphora</i> with <i>anaphora</i>.</p>
-<p><a href="#memory">Compare 1 Corinthians 11.24</a> · <a href="https://biblehub.com/wh/hebrews/10.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#memory">Compare 1 Corinthians 11.24</a> · <a href="https://biblehub.com/wh/hebrews/10.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <article id="priesthood">
@@ -476,11 +442,11 @@
 <p><b class="label">English</b>But you are a chosen lineage, a royal priesthood, a holy nation … you who once were no people, but now are god’s people …</p>
 <details><summary>Notes</summary>
 <p>Three Greek collective nouns have distinct equivalents. <i>Genti</i> denotes descent, <i>teut</i> a tribe and <i>leuds</i> a people. In verse 10 both languages omit the verb, leaving <i>leuds</i> to carry the contrast between “once” and “now”.</p>
-<p><a href="#household">Compare 1 Timothy 3.15b</a> · <a href="https://biblehub.com/wh/1_peter/2.htm">Greek source</a> · <a href="#top">Top</a></p>
+<p><a href="#household">Compare 1 Timothy 3.15b</a> · <a href="https://biblehub.com/wh/1_peter/2.htm">Greek parallel</a> · <a href="#top">Top</a></p>
 </details>
 </article>
 <h2 id="concordance">V. Greek–Sambahsa concordance</h2>
-<p id="terms" class="small">Links give occurrences by headword. For example, <em>nous</em> includes <em>noun</em>, <em>noos</em> and <em>noi</em>. A dagger (†) marks a form without a separate entry in the <a href="https://sambahsa.github.io/dictionar/">Sambahsa dictionary</a> consulted here. Listed words may also carry a wider sense in these readings. “Supplement” marks terms outside the fragments.</p>
+<p id="terms" class="small">Links give occurrences by headword. For example, <em>nous</em> includes <em>noun</em>, <em>noos</em> and <em>noi</em>. A dagger (†) marks a form without a separate dictionary entry. Listed words may also carry a wider sense in these readings. “Supplement” marks terms outside the fragments.</p>
 <div id="lookup" hidden><input type="search" aria-label="Filter vocabulary" placeholder="Greek, Sambahsa or English"> <output aria-live="polite"></output></div>
 <table class="concordance" aria-labelledby="concordance">
 <thead><tr><th scope="col">Greek</th><th scope="col">Sambahsa</th><th scope="col">Readings and notes</th></tr></thead>
@@ -552,8 +518,8 @@
 <tr><th scope="row"><em lang="grc-Latn">zōē</em><small>life</small></th><td>gwit</td><td><a href="#v9-3">Did. 9.3</a> <a href="#v10-3">Did. 10.3</a> <a href="#bread">John 6.48</a></td></tr>
 </tbody></table>
 <details id="rescue"><summary>Saving, delivering and letting go</summary>
-<p>In <a href="#v10-5">Didache 10.5</a> the infinitive <i>rhysasthai</i> is rendered <i>behrge</i>. The <a href="https://sambahsa.github.io/dictionar/">dictionary</a> gives <i>behrg</i> the sense “put out of danger”.</p>
-<p><a href="https://biblehub.com/wh/2_timothy/4.htm">2 Timothy 4.18</a> puts two verbs side by side. The lord will deliver me <em>from</em> every evil deed (<i>rhysetai</i>) and save me <em>for</em> his heavenly kingdom (<i>sōsei</i>). The surviving passages do not show whether the translator distinguished the two verbs consistently.</p>
+<p>In <a href="#v10-5">Didache 10.5</a> the infinitive <i>rhysasthai</i> is rendered <i>behrge</i>. Here <i>behrg</i> means “put out of danger”.</p>
+<p><a href="https://biblehub.com/wh/2_timothy/4.htm">2 Timothy 4.18</a> contains two future forms, <i>rhysetai</i> “will deliver” and <i>sōsei</i> “will save”. The surviving passages do not show whether the translator distinguished the two verbs consistently.</p>
 <p>Possible equivalents in related passages</p>
 <ul>
 <li><i>diasōzō</i> · <span>noseih</span> “help out”. Compare <span>nehs</span> “get through”. At the end of the shipwreck in <a href="https://biblehub.com/wh/acts/27.htm">Acts 27.44</a>, everyone comes safely through to land.</li>
@@ -562,14 +528,13 @@
 </ul>
 <p>In Gothic, <a href="https://wulfila.be/gothic/browse/text/03/09/24.html">Luke 9.24</a> pairs <i>nasjan</i> and <i>ganasjiþ</i> with two forms of <i>sōzō</i>. In <a href="https://wulfila.be/gothic/browse/text/01/06.html">Matthew 6.12–13</a> the petitions for forgiveness and deliverance use two different commands, <i>aflet</i> and <i>lausei</i>.</p>
 </details>
-<h2 id="sources">Sources and editorial notes</h2>
-<p class="small">The Greek parallels for the prayers follow the <a href="https://verbaipsa.org/antike/didache/">Didache</a>, chapters 9 and 10. For the Gospels and letters the Greek is printed according to <a href="https://biblehub.com/wh/john/1.htm">Westcott and Hort’s 1881 text</a>. Punctuation follows the sense of each passage.</p>
+<h2 id="sources">Reading the fragments</h2>
+<p class="small">The prayers follow the order of the <a href="https://verbaipsa.org/antike/didache/">Didache</a>, chapters 9 and 10. In <a href="#v9-4">Didache 9.4</a>, the translator uses <i>kwaht</i> twice, first for the Greek participle <i>synakhthen</i> and then with <i>estu</i> for the imperative <i>synakhthētō</i>.</p>
 <p class="small">Greek <i>ē</i> and <i>ō</i> mark long vowels. Initial <i>h</i> marks rough breathing. An <i>i</i> after a long vowel can represent iota subscript.</p>
 <p class="small">For the language of dipping, compare <a href="https://verbaipsa.org/antike/didache/">Didache 7.3</a> and the parallel use of Latin <a href="https://cld.bbaw.de/lemma/lat/tingo"><em>tingō</em></a> for baptism. See also the derivation of <a href="https://en.wiktionary.org/wiki/%CF%80%CF%81%CE%BF%CF%86%CE%AE%CF%84%CE%B7%CF%82"><em>prophētēs</em></a>.</p>
-<p class="small">See the <a href="https://sambahsa.github.io/dictionar/">Sambahsa dictionary</a> and the <a href="https://upload.wikimedia.org/wikipedia/commons/7/7e/Sambahsa_-_Complete_Grammar.pdf">Complete Grammar</a> for vocabulary and inflection. For the history of the Prythan settlements, see the <a href="index.html#prythans">historical outline</a>.</p>
+<p class="small">Read more about <a href="history.html#prythans">the Prythan settlements along the upper Euphrates</a>.</p>
 </main>
-<footer><a href="#top">Back to the fragments</a><a href="https://sambahsa.github.io/">Sambahsa home</a></footer>
-</div>
+<footer><a href="#top">Back to the fragments</a><a href="index.html">Sambahsa home</a></footer>
 <script>
 const lookup = document.querySelector('#lookup');
 const field = lookup.querySelector('input');
